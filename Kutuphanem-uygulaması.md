@@ -7,4 +7,4 @@ Bu uygulama daha önceden yazmış olduğum [KutuphaneSistemi](https://github.co
 * Viewmodel
 * Dagger-Hilt
 
-
+Uygulama yine web servis ile veri alış veriş yapmakta olup bu işlem için Retrofit kullanmaya devam ettim. Diğer uygulamaya nazaran daha sadece bir görünüm,screen rotate ile uygulamayı kullanabilme ve MotionLayout ile daha güzel görünümler getirdim.
